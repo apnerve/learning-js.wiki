@@ -1,1 +1,1 @@
-So, I'm re-learning JS. My main goal is to explore this language from the functional programming paradigm and learn enough to teach someone easily.
+So, I'm re-learning JS. My main goal is to explore the functional programming aspect of it and learn sufficiently enough to teach it to someone else easily.
