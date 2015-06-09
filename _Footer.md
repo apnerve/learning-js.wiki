@@ -1,0 +1,1 @@
+So, I'm re-learning JS. My main goal is to explore this language from the functional programming paradigm and learn enough to teach someone easily.
