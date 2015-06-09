@@ -1,0 +1,1 @@
+So my friend, Ankit, is also re-learning JS. Check out his journal here - https://github.com/ankitml/learning-js/wiki
